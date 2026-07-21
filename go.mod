@@ -1,8 +1,6 @@
 module github.com/jamesburns-rts/harvest-go-cli
 
-go 1.24.1
-
-toolchain go1.24.5
+go 1.25.0
 
 require (
 	github.com/antchfx/htmlquery v1.3.4
@@ -12,7 +10,7 @@ require (
 	github.com/olekukonko/tablewriter v1.0.9
 	github.com/spf13/cobra v1.9.1
 	github.com/spf13/viper v1.20.1
-	golang.org/x/net v0.42.0
+	golang.org/x/net v0.55.0
 	golang.org/x/oauth2 v0.30.0
 )
 
@@ -41,8 +39,8 @@ require (
 	github.com/spf13/cast v1.9.2 // indirect
 	github.com/spf13/pflag v1.0.7 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
-	golang.org/x/sys v0.34.0 // indirect
-	golang.org/x/text v0.27.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
